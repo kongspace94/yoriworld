@@ -63,7 +63,7 @@
         <tr><td><kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>R</kbd></td><td>스킬 쓰기</td><td><kbd>P</kbd></td><td>파티</td></tr>
         <tr><td><kbd>V</kbd></td><td>RPG 장비 꺼내기 / 넣기</td><td><kbd>I</kbd></td><td>RPG 가방</td></tr>
         <tr><td><kbd>U</kbd></td><td>지도 · NPC 찾기</td><td><kbd>N</kbd></td><td>퀘스트 길 안내</td></tr>
-        <tr><td><kbd>H</kbd></td><td>꺼내 둔 탈것 펫 타기 / 내리기 (Shift로도 내림)</td><td><kbd>;</kbd></td><td>알림 상자 켜기 / 끄기</td></tr>
+        <tr><td><kbd>Shift</kbd></td><td>탈것 펫에서 내리기</td><td><kbd>;</kbd></td><td>알림 상자 켜기 / 끄기</td></tr>
         <tr><td><kbd>Y</kbd></td><td>요청 수락</td><td><kbd>Backspace</kbd></td><td>요청 거절</td></tr>
       </table>
       <p style="color:var(--soft);font-size:14px;margin-top:10px">키는 옵션 → 조작에서 바꿀 수 있어요.</p>
@@ -162,7 +162,7 @@
       <div class="card"><h3 style="margin-top:0">🔔 마을 발전 기금</h3><p>골드나 재료를 기부하면 기금이 쌓여 서버 전체에 혜택이 생겨요. 기금 창 아래 내 가방에서 기부할 물건을 눌러요.</p></div>
       <div class="card"><h3 style="margin-top:0">📋 의뢰 · 시세</h3><p>분수 앞 게시판(또는 <kbd>B</kbd> → 의뢰)에 매일 의뢰가 바뀌어요. 시세 창에서 오늘 판매가와 7일 그래프를 봐요.</p></div>
       <div class="card"><h3 style="margin-top:0">💰 거래</h3><p><kbd>B</kbd> → 거래소에서 사고팔고, 1:1 거래로 옆 사람과 아이템 · 골드를 바꿔요.</p></div>
-      <div class="card"><h3 style="margin-top:0">🐎 탈것</h3><p>탈것은 야생에서 포획하는 <b>탈것 펫</b>이에요 (땅 탈것 · 나는 탈것). <kbd>B</kbd> → 펫에서 꺼내면 따라다니고 (한 번에 한 마리), 안장을 단 뒤 <kbd>H</kbd> 키로 타요. 날 때는 점프 = 날갯짓, 보는 쪽으로 오르내리고, 기력이 바닥나면 내려와서 쉬어요.</p></div>
+      <div class="card"><h3 style="margin-top:0">🐎 탈것</h3><p>탈것은 야생에서 포획하는 <b>탈것 펫</b>이에요 (땅 탈것 · 나는 탈것). <kbd>B</kbd> → 펫에서 고르고 '타기'. 날 때는 점프 = 날갯짓, 보는 쪽으로 오르내리고, 기력이 바닥나면 내려와서 쉬어요.</p></div>
     </div>
   </section>
 
@@ -172,6 +172,8 @@
       <p><b>채광 · 벌목 · 낚시 · 농사 · 요리 · 연금술</b>은 누구나 다 할 수 있어요. 하면 할수록 생활 스킬 레벨이 오르고, <kbd>O</kbd> 창에서 패시브를 켜요.</p>
       <ul>
         <li>낚시로 잡은 물고기는 <b>물고기 도감</b>에 기록돼요</li>
+        <li>작물은 <b>씨앗 상인</b>에게 씨앗을 사서 키우고, 같은 상인에게 팔아요. <b>주문 보기</b>의 주문을 채우면 그냥 팔 때의 1.5배를 받아요</li>
+        <li><b>물조리개</b>로 밭에 물을 주면 작물이 한 단계 자라요. 구리 주괴 5개와 양동이로 만들고, 철 · 다이아몬드로 올리면 더 넓게 뿌려요</li>
         <li>요리 · 연금술은 전용 창에서 재료를 골라 만들어요. 양조기는 웅크리고 누르면 원래 바닐라 창이 열려요</li>
         <li>야생 땅속 깊은 곳의 <b>에테르 원석</b>은 스킬 강화에 써요</li>
       </ul>
@@ -188,7 +190,7 @@
   <section id="death">
     <h2><span class="no">11</span>죽었을 때</h2>
     <div class="card">
-      <p>죽은 자리에 <b>무덤 상자</b>가 생기고 화면 오른쪽 위에 무덤까지 거리와 방향이 떠요. 찾아가서 열면 물건을 돌려받아요.</p>
+      <p>죽은 자리에 <b>무덤 상자</b>가 생기고 미니맵에 <b>X</b>로 표시돼요. 찾아가서 열면 물건을 돌려받아요.</p>
     </div>
   </section>
 </main>
